@@ -60,15 +60,23 @@
 </table>
 
 <a href="https://nixos.org">
-<img src="https://cdn.simpleicons.org/nixos/91C5A0" height="30" alt="NixOS" />
+  <img src="https://cdn.simpleicons.org/nixos/91C5A0" height="30" alt="NixOS" />
 </a>
 &nbsp;&nbsp;
 <a href="https://archlinux.org">
-<img src="https://cdn.simpleicons.org/archlinux/91C5A0" height="30" alt="Arch Linux" />
+  <img src="https://cdn.simpleicons.org/archlinux/91C5A0" height="30" alt="Arch Linux" />
+</a>
+&nbsp;&nbsp;
+<a href="https://artixlinux.org">
+  <img src="https://cdn.simpleicons.org/artixlinux/91C5A0" height="30" alt="Artix Linux" />
+</a>
+&nbsp;&nbsp;
+<a href="https://ubuntu.com">
+  <img src="https://cdn.simpleicons.org/ubuntu/91C5A0" height="30" alt="Ubuntu" />
 </a>
 &nbsp;&nbsp;
 <a href="https://linuxmint.com">
-<img src="https://cdn.simpleicons.org/linuxmint/91C5A0" height="30" alt="Linux Mint" />
+  <img src="https://cdn.simpleicons.org/linuxmint/91C5A0" height="30" alt="Linux Mint" />
 </a>
 
 </div>
