@@ -88,7 +88,7 @@
 </a>
 &nbsp;&nbsp;
 <a href="https://blackarch.org">
-  <img src="https://cdn.simpleicons.org/blackarch/91C5A0" height="30" alt="BlackArch Linux" />
+  <img src="https://blackarch.org/images/logo.png" height="30" alt="BlackArch Linux" />
 </a>
 </a>
 
