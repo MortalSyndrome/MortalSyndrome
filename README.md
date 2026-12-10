@@ -78,5 +78,18 @@
 <a href="https://linuxmint.com">
   <img src="https://cdn.simpleicons.org/linuxmint/91C5A0" height="30" alt="Linux Mint" />
 </a>
+&nbsp;&nbsp;
+<a href="https://debian.org">
+  <img src="https://cdn.simpleicons.org/debian/91C5A0" height="30" alt="Debian" />
+</a>
+&nbsp;&nbsp;
+<a href="https://www.kali.org">
+  <img src="https://cdn.simpleicons.org/kalilinux/91C5A0" height="30" alt="Kali Linux" />
+</a>
+&nbsp;&nbsp;
+<a href="https://blackarch.org">
+  <img src="https://cdn.simpleicons.org/blackarch/91C5A0" height="30" alt="BlackArch Linux" />
+</a>
+</a>
 
 </div>
