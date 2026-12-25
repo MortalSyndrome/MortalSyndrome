@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/void.svg" width="100%" alt="MortalSyndrome. Developer and designer, at home on Void Linux">
-
 <br>
 
 
