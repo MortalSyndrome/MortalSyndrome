@@ -4,7 +4,43 @@
 
 <br>
 
-<sub>Python&emsp;Rust&emsp;TypeScript&emsp;JavaScript&emsp;Bash&emsp;React&emsp;Tauri&emsp;Godot&emsp;Figma</sub>
+cd ~/MortalSyndrome && git pull --rebase
+cat > /tmp/icons.py <<'EOF'
+import re, urllib.request
+from pathlib import Path
+
+ICONS = [("Python", "python", "4B8BBE"), ("Rust", "rust", "DEA584"),
+         ("TypeScript", "typescript", "3178C6"), ("JavaScript", "javascript", "F7DF1E"),
+         ("Bash", "gnubash", "4EAA25"), ("React", "react", "61DAFB"),
+         ("Tauri", "tauri", "FFC131"), ("Godot", "godotengine", "478CBF"),
+         ("Figma", "figma", "F24E1E")]
+
+folder = Path("assets/icons")
+folder.mkdir(parents=True, exist_ok=True)
+tags = []
+for name, slug, color in ICONS:
+    req = urllib.request.Request(f"https://cdn.simpleicons.org/{slug}/{color}",
+                                 headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req) as r:
+        d = re.search(r'<path d="([^"]+)"', r.read().decode()).group(1)
+    (folder / f"{slug}.svg").write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">'
+        f'<rect x="1" y="1" width="62" height="62" rx="16" fill="#000" stroke="#1f4d35" stroke-width="2"/>'
+        f'<path transform="translate(16 16) scale(1.333)" fill="#{color}" d="{d}"/></svg>')
+    tags.append(f'<img src="assets/icons/{slug}.svg" width="48" alt="{name}" title="{name}">')
+
+block = "<!--icons-->\n<p>\n" + "&nbsp;\n".join(tags) + "\n</p>\n<!--/icons-->"
+readme = Path("README.md")
+text = readme.read_text(encoding="utf-8")
+pattern = r"<!--icons-->.*?<!--/icons-->|<sub>Python.*?</sub>"
+text, count = re.subn(pattern, lambda m: block, text, flags=re.S)
+if not count:
+    head, tag, tail = text.rpartition("</div>")
+    text = head + block + "\n\n" + tag + tail
+readme.write_text(text, encoding="utf-8")
+print(len(tags), "icons added")
+EOF
+python3 /tmp/icons.py && git add -A && git commit -m "feat: tech icons" && git push
 
 <!--repos-->
 <br>
