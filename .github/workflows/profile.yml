@@ -1,0 +1,26 @@
+name: Update profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?color_snake=#2f7a50&color_dots=#ebf2ed,#b7d9c3,#7fbf98,#4a9a6b,#2f6b47
+            assets/snake-dark.svg?color_snake=#e8f3ec&color_dots=#161f1a,#23432f,#31664a,#478061,#7fd0a0
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || (git commit -m "chore: refresh profile assets" && git push)
