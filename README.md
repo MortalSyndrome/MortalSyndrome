@@ -33,4 +33,18 @@
 <a href="https://github.com/MortalSyndrome/linux-command-cheat-sheet"><img src="assets/repos/linux-command-cheat-sheet.svg" width="32%" alt="linux-command-cheat-sheet"></a>
 
 <!--/repos-->
+<!--icons-->
+<p>
+<img src="assets/icons/python.svg" width="48" alt="Python" title="Python">&nbsp;
+<img src="assets/icons/rust.svg" width="48" alt="Rust" title="Rust">&nbsp;
+<img src="assets/icons/typescript.svg" width="48" alt="TypeScript" title="TypeScript">&nbsp;
+<img src="assets/icons/javascript.svg" width="48" alt="JavaScript" title="JavaScript">&nbsp;
+<img src="assets/icons/gnubash.svg" width="48" alt="Bash" title="Bash">&nbsp;
+<img src="assets/icons/react.svg" width="48" alt="React" title="React">&nbsp;
+<img src="assets/icons/tauri.svg" width="48" alt="Tauri" title="Tauri">&nbsp;
+<img src="assets/icons/godotengine.svg" width="48" alt="Godot" title="Godot">&nbsp;
+<img src="assets/icons/figma.svg" width="48" alt="Figma" title="Figma">
+</p>
+<!--/icons-->
+
 </div>
