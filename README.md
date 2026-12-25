@@ -12,7 +12,6 @@
 <a href="https://github.com/MortalSyndrome/void-linux-handbook"><img src="assets/repos/void-linux-handbook.svg" width="32%" alt="void-linux-handbook"></a>
 <a href="https://github.com/MortalSyndrome/void-arsenal"><img src="assets/repos/void-arsenal.svg" width="32%" alt="void-arsenal"></a>
 <a href="https://github.com/MortalSyndrome/void-packages"><img src="assets/repos/void-packages.svg" width="32%" alt="void-packages"></a>
-<a href="https://github.com/MortalSyndrome/yappologistic"><img src="assets/repos/yappologistic.svg" width="32%" alt="yappologistic"></a>
 <a href="https://github.com/MortalSyndrome/kit-vcs"><img src="assets/repos/kit-vcs.svg" width="32%" alt="kit-vcs"></a>
 <a href="https://github.com/MortalSyndrome/discord-js-encyclopedia-fa.md"><img src="assets/repos/discord-js-encyclopedia-fa.md.svg" width="32%" alt="discord-js-encyclopedia-fa.md"></a>
 <a href="https://github.com/MortalSyndrome/Black-Void-Packages"><img src="assets/repos/Black-Void-Packages.svg" width="32%" alt="Black-Void-Packages"></a>
