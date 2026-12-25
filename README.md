@@ -1,38 +1,13 @@
 <div align="center">
 
-<br>
+<img src="assets/void.svg" width="100%" alt="MortalSyndrome. Developer and designer, at home on Void Linux">
 
-# MortalSyndrome
-
-Developer and designer, at home on Void Linux.
-
-<sub><a href="https://github.com/MortalSyndrome?tab=repositories">Repositories</a>&emsp;/&emsp;<a href="https://linux-terminal-mastery.qubisuw.workers.dev">Linux course</a></sub>
+<a href="https://github.com/MortalSyndrome/linux-terminal-mastery"><img src="assets/linux-terminal-mastery.svg" width="100%" alt="linux-terminal-mastery: A free Persian course, from first command to power user"></a>
+<a href="https://github.com/MortalSyndrome/Black-Void-Packages"><img src="assets/Black-Void-Packages.svg" width="100%" alt="Black-Void-Packages: Security tools for Void Linux, packaged for XBPS"></a>
+<a href="https://github.com/MortalSyndrome/void-arsenal"><img src="assets/void-arsenal.svg" width="100%" alt="void-arsenal: Void templates for software outside the official tree"></a>
 
 <br>
 
-</div>
+<sub>Python&emsp;Rust&emsp;TypeScript&emsp;JavaScript&emsp;Bash&emsp;React&emsp;Tauri&emsp;Godot&emsp;Figma</sub>
 
----
-
-### Selected work
-
-**[linux-terminal-mastery](https://github.com/MortalSyndrome/linux-terminal-mastery)**<br>
-A free Persian course, from first command to power user.
-
-**[Black-Void-Packages](https://github.com/MortalSyndrome/Black-Void-Packages)**<br>
-Security tools for Void Linux, packaged for XBPS.
-
-**[void-arsenal](https://github.com/MortalSyndrome/void-arsenal)**<br>
-Void templates for software outside the official tree.
-
----
-
-### Toolbox
-
-`Python`  `Rust`  `TypeScript`  `JavaScript`  `Bash`  `React`  `Tauri`  `SQLite`  `Godot`  `Figma`
-
-<br>
-
-<div align="center">
-<sub>Less, but better.</sub>
 </div>
