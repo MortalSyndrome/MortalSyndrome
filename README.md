@@ -18,6 +18,7 @@
   <img src="https://shields.io" />
   <img src="https://shields.io" />
   <img src="https://shields.io" />
+  <img src="https://shields.ioMortalSyndrome?style=for-the-badge&color=478061" />
 </p>
 
 </div>
@@ -33,14 +34,21 @@
 ```rust
 struct Dev {
     handle: &'static str,
+    location: &'static str,
     os: &'static str,
-    focus: [&'static str; 3],
+    focus: [&'static str; 4],
 }
 
 const PROFILE: Dev = Dev {
     handle: "MortalSyndrome",
+    location: "Rasht, Iran",
     os: "Void Linux (runit + Wayland)",
-    focus: ["Rust/Python Tooling", "XBPS & Security", "Godot Pixel Dev"],
+    focus: [
+        "Systems & TUI Tooling",
+        "XBPS & Cyber Security",
+        "Godot 2D Pixel Dev",
+        "Persian Open-Source Books",
+    ],
 };
 ```
 
@@ -63,7 +71,9 @@ const PROFILE: Dev = Dev {
 
 <div align="center">
   <p><img src="https://skillicons.dev" /></p>
+  <p><img src="https://skillicons.dev" /></p>
   <p>
+    <img src="https://shields.io" />
     <img src="https://shields.io" />
     <img src="https://shields.io" />
     <img src="https://shields.io" />
@@ -79,8 +89,12 @@ const PROFILE: Dev = Dev {
 <div align="center">
   <a href="https://github.com/MortalSyndrome/voidforge"><img width="48%" src="https://vercel.appMortalSyndrome&repo=voidforge&theme=github_dark&hide_border=true&title_color=478061&icon_color=478061" /></a>
   <a href="https://github.com/MortalSyndrome/Black-Void-Packages"><img width="48%" src="https://vercel.appMortalSyndrome&repo=Black-Void-Packages&theme=github_dark&hide_border=true&title_color=478061&icon_color=478061" /></a>
-  <a href="https://github.com/MortalSyndrome/git-course-fa"><img width="48%" src="https://vercel.appMortalSyndrome&repo=git-course-fa&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8" /></a>
-  <a href="https://github.com/MortalSyndrome/rust-persian-book"><img width="48%" src="https://vercel.appMortalSyndrome&repo=rust-persian-book&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8" /></a>
+  <a href="https://github.com/MortalSyndrome/sawari-vis"><img width="48%" src="https://vercel.appMortalSyndrome&repo=sawari-vis&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8" /></a>
+  <a href="https://github.com/MortalSyndrome/kit-vcs"><img width="48%" src="https://vercel.appMortalSyndrome&repo=kit-vcs&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8" /></a>
+  <a href="https://github.com/MortalSyndrome/git-course-fa"><img width="48%" src="https://vercel.appMortalSyndrome&repo=git-course-fa&theme=github_dark&hide_border=true&title_color=a78bfa&icon_color=a78bfa" /></a>
+  <a href="https://github.com/MortalSyndrome/rust-persian-book"><img width="48%" src="https://vercel.appMortalSyndrome&repo=rust-persian-book&theme=github_dark&hide_border=true&title_color=a78bfa&icon_color=a78bfa" /></a>
+  <a href="https://github.com/MortalSyndrome/linux-terminal-mastery"><img width="48%" src="https://vercel.appMortalSyndrome&repo=linux-terminal-mastery&theme=github_dark&hide_border=true&title_color=f59e0b&icon_color=f59e0b" /></a>
+  <a href="https://github.com/MortalSyndrome/vim-nvim-mastery"><img width="48%" src="https://vercel.appMortalSyndrome&repo=vim-nvim-mastery&theme=github_dark&hide_border=true&title_color=f59e0b&icon_color=f59e0b" /></a>
 </div>
 
 ---
