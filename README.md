@@ -41,22 +41,3 @@ const FOCUS: [&str; 3] = ["Rust & Python", "XBPS & Security", "Godot 2D"];
 </div>
 
 ---
-
-### `~/projects`
-
-<div align="center">
-  <a href="https://github.com/voidforge"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=MortalSyndrome&repo=voidforge&theme=github_dark&hide_border=true&title_color=478061&icon_color=478061" /></a>
-  <a href="https://github.com/Black-Void-Packages"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=MortalSyndrome&repo=Black-Void-Packages&theme=github_dark&hide_border=true&title_color=478061&icon_color=478061" /></a>
-  <a href="https://github.com/git-course-fa"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=MortalSyndrome&repo=git-course-fa&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8" /></a>
-  <a href="https://github.com/rust-persian-book"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=MortalSyndrome&repo=rust-persian-book&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8" /></a>
-</div>
-
----
-
-### `~/stats`
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MortalSyndrome&show_icons=true&theme=github_dark&hide_border=true&title_color=478061&icon_color=478061" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MortalSyndrome&layout=compact&theme=github_dark&hide_border=true&title_color=478061" />
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=MortalSyndrome&bg_color=0d1117&color=8b949e&line=478061&point=38bdf8&area=true&hide_border=true" />
-</div>
